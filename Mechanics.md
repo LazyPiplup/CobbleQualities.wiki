@@ -1,2 +1,2 @@
-**Unique Shiny Drops:**
-_Shiny cobblemon now have a custom lootpool alongside their existing one! Tired of boring shinies you dont like? Constantly finding duplicates you already own? Well no more! Shiny cobblemon now have weighted lootpools alongside their normal ones to liven the chance you are always guaranteed at least 1 shiny piece or even potentially a full shard!_
+**Unique Shiny Drops:**  
+_Shiny Cobblemon now have their own custom loot pool in addition to their normal drops! Tired of shinies you don’t want or constantly getting duplicates? With weighted shiny loot tables, every shiny encounter now guarantees at least one shiny piece — and you might even score a full shard!_
