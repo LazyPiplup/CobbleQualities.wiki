@@ -1,5 +1,3 @@
-# Items
-
 ## Portable PC
 Open your PC anywhere.
 
