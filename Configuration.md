@@ -1,5 +1,3 @@
-# Configuration
-
 ShinyLootPool Config <config/cobblequalities/shinylootpool.json>:
 ```
 {
