@@ -7,3 +7,4 @@ Pages:
 - [[Gamerules]]
 - [[Commands]]
 - [[Configuration]]
+- [[Mechanics]]
